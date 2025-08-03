@@ -6,7 +6,7 @@
     <title>Energías Limpias y Sostenibilidad</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body onload="mostrarAlerta()">
     <header>
         <h1>Energías Limpias y Sostenibilidad</h1>
         <nav>
@@ -26,12 +26,17 @@
 
         <section class="benefits">
             <h2>Beneficios de las Energías Limpias</h2>
-            <ul>
+            <button onclick="toggleBeneficios()">Mostrar/Ocultar beneficios</button>
+            <ul id="lista-beneficios">
                 <li>🌱 Reducción de Emisiones de CO₂</li>
                 <li>🌬️ Disminución de la Contaminación atmosférica</li>
                 <li>☀️ Disponibilidad inagotable de recursos naturales como el sol</li>
                 <li>⚡ Impulso al desarrollo de Comunidades Energéticas</li>
             </ul>
+        </section>
+
+        <section class="tools">
+            <button onclick="cambiarFondo()">Cambiar color de fondo</button>
         </section>
     </main>
 
@@ -41,6 +46,9 @@
             <a href="mailto:arley.villa@udea.edu.co">✉️ Contacto</a> |
             <a href="https://www.google.com" target="_blank">🌐 Google</a>
         </p>
+        <p id="fecha-hora"></p>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
